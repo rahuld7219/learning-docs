@@ -673,6 +673,67 @@ To solve binary tree problems, you must think recursively. When thinking about d
 https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
 https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/description/
 
+#### Binary Tree DFS Iterative Code Fromat
+All three types of DFS can be implemented iteratively, but postorder and inorder are more complicated to implement than preorder (which is very easy). For most problems, the type of DFS doesn't matter. Code format for implementing a DFS iteratively (here preorder):
+```
+/**
+ * Problem: Find Maximum Depth of Binary Tree
+ *
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+// We don't have the return values like recursion to store the depths,
+// so we will instead need to associate the current depth with each node on the stack. We can use 2 stacks also instead of creating a Pair object.
+class Pair {
+    TreeNode node;
+    int depth;
+    Pair(TreeNode node, int depth) {
+        this.node = node;
+        this.depth = depth;
+    }
+}
+
+class Solution {
+    public int maxDepth(TreeNode root) {
+        if (root == null) {
+            return 0;
+        }
+        
+        Stack<Pair> stack = new Stack<>();
+        stack.push(new Pair(root, 1));
+        int ans = 0;
+        
+        while (!stack.empty()) {
+            Pair pair = stack.pop();
+            TreeNode node = pair.node;
+            int depth = pair.depth;
+            
+            ans = Math.max(ans, depth);
+            if (node.left != null) {
+                stack.push(new Pair(node.left, depth + 1));
+            }
+            if (node.right != null) {
+                stack.push(new Pair(node.right, depth + 1));
+            }
+        }
+
+        return ans;
+    }
+}
+NOTE: In the code, we are adding node.left before node.right. But we visiting right before left as popping from a stack removes the most recently added element, thus when working iteratively, the visit order is opposite the insertion order.
+```
+
 ## Binary trees - BFS
 A **"full"** binary tree (sometimes referred to as a proper, plane, or strict binary tree) is a tree in which every node has either 0 or 2 children.<br>
 A **"complete"** binary tree is one where every level (except possibly the last) is full, and all the nodes in the last level are as left as possible. A complete binary tree can be efficiently represented using an array.<br>
