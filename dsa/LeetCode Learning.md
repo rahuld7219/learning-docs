@@ -694,7 +694,8 @@ All three types of DFS can be implemented iteratively, but postorder and inorder
  * }
  */
 // We don't have the return values like recursion to store the depths,
-// so we will instead need to associate the current depth with each node on the stack. We can use 2 stacks also instead of creating a Pair object.
+// so we will instead need to associate the current depth with each node on the stack.
+// We can use 2 stacks also instead of creating a Pair object.
 class Pair {
     TreeNode node;
     int depth;
@@ -731,8 +732,9 @@ class Solution {
         return ans;
     }
 }
-NOTE: In the code, we are adding node.left before node.right. But we visiting right before left as popping from a stack removes the most recently added element, thus when working iteratively, the visit order is opposite the insertion order.
 ```
+**NOTE:** In the code, we are adding node.left before node.right. But we visiting right before left as popping from a stack removes the most recently added element, thus when working iteratively, the visit order is opposite the insertion order.
+
 
 ## Binary trees - BFS
 A **"full"** binary tree (sometimes referred to as a proper, plane, or strict binary tree) is a tree in which every node has either 0 or 2 children.<br>
