@@ -674,7 +674,12 @@ https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/<br>
 https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/description/
 
 #### Binary Tree DFS Iterative Code Fromat
-All three types of DFS can be implemented iteratively, but postorder and inorder are more complicated to implement than preorder (which is very easy). For most problems, the type of DFS doesn't matter. Code format for implementing a DFS iteratively (here preorder):
+All three types of DFS can be implemented iteratively, but postorder and inorder are more complicated to implement than preorder (which is very easy). For most problems, the type of DFS doesn't matter.
+We make use of a stack and use a while loop until the stack is empty. In each iteration of the while loop, we handle a single node - this is equivalent to a given function call in the recursive implementation. All the logic that is done in the function should be done in the while loop, including handling the children, which is done by pushing to the stack.
+
+**To start think what data to put in stack, generally a entry in stack should have all the info that a stack would have when using recursion approach, that's what Pair class represent in below example.**
+
+Code format for implementing a DFS iteratively (here preorder):
 ```
 /**
  * Problem: Find Maximum Depth of Binary Tree
