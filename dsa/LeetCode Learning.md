@@ -749,6 +749,8 @@ In BFS, we traverse all nodes at a given depth before moving on to the next dept
 If we performed **DFS** on a large tree, the **depth** of the nodes you would traverse may look something **like 0, 1, 2, 3, 4, 5, 6, ....**<br>
 If we performed **BFS** on a large complete binary tree, the **depth** of the nodes you would traverse would look **like 0, 1, 1, 2, 2, 2, 2, 3, 3, ....**<br><br>
 While DFS was implemented using a stack (recursion uses a stack under the hood), BFS is implemented **iteratively with a queue.** You can implement BFS with recursion, but it wouldn't make sense as it's a lot more difficult without any benefit.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b385d77e-6028-4506-88ea-04fe8c4d55bd" />
+
 
 ### When to use BFS vs DFS?
 Mostly, it doesn't matter what we use, because every "visit" to a node will store sufficient information irrespective of visit order.
