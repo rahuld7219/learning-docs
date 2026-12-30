@@ -491,7 +491,12 @@ For algorithm problems, queues are less common than stacks, and the problems are
 **// Get size**  
 **queue.size(); // 3**
 
-- We can use **ArrayDeque** instead of LinkedList for Queue. ArrayDeque is internally array(Circular array) and LinkedList is internally doubly linked list.
+- We can use Deque (doubly ended queue) if want to insert/delete from both ends, LinkedList implements **Deque** interface<br>
+**Deque\<Integer\> queue \= new LinkedList\<\>(Arrays.asList(1, 2, 3));**
+<img width="510" height="160" alt="image" src="https://github.com/user-attachments/assets/f4f3bbfe-610d-433f-b6a4-0219b22c01fc" />
+<img width="747" height="182" alt="image" src="https://github.com/user-attachments/assets/7e697e42-0571-4fb9-a4ea-57cab5411612" />
+
+- We can also use **ArrayDeque** instead of LinkedList for Queue. ArrayDeque is internally array(Circular array) and LinkedList is internally doubly linked list.
 
 # Monotonic
 
