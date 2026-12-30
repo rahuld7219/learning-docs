@@ -443,7 +443,6 @@ One more reason to use Deque over Stack is Deque has the ability to use streams 
 **Deque\<Integer\> deque \= new ArrayDeque\<\>();**  
         **stack.push(1);//1 is the top**  
         **stack.push(2);//2 is the top**
-
         **deque.push(1);//1 is the top**  
         **deque.push(2);//2 is the top**
 
@@ -496,7 +495,7 @@ For algorithm problems, queues are less common than stacks, and the problems are
 <img width="510" height="160" alt="image" src="https://github.com/user-attachments/assets/f4f3bbfe-610d-433f-b6a4-0219b22c01fc" />
 <img width="747" height="182" alt="image" src="https://github.com/user-attachments/assets/7e697e42-0571-4fb9-a4ea-57cab5411612" />
 
-- Deque also have push and pop methods to behave like stack, peek works the same always, it gets the element from the beginning of the Deque.
+- Deque also have **push** and **pop** methods to behave like stack, **peek()** works the same always whether we use it as stack or queue, it always gets the element from the beginning of the Deque.
 - We can also use **ArrayDeque** instead of LinkedList for Deque. ArrayDeque is internally array(Circular array) and LinkedList is internally doubly linked list.
 
 # Monotonic
