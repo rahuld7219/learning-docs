@@ -642,6 +642,24 @@ public void inorderDfs(Node node) {
     return;
 }
 ```
+**Iterative inorder**
+```
+public void iterativeInorder(TreeNode root) {
+        Stack<TreeNode> stack = new Stack<>();
+        TreeNode curr = root;
+        while (!stack.isEmpty() || curr != null) {
+            if (curr != null) {
+                // go left most
+                stack.push(curr);
+                curr = curr.left;
+            } else {
+                curr = stack.pop();
+                System.out.println(curr.val);
+                curr = curr.right;
+            }
+        }
+    }
+```
 Notice that for any given node, its value is not printed until all values in the left subtree are printed.
 
 ### Postorder traversal
