@@ -807,6 +807,7 @@ With a binary search tree, operations like searching, adding, and removing can b
 A tree that had no right children and was just a straight line (basically a linked list), the time complexity would be O(n).
 
 _**Trivia to know: an inorder DFS traversal prioritizing left before right on a BST will handle the nodes in sorted order.**_
+https://leetcode.com/problems/minimum-absolute-difference-in-bst/description/
 https://leetcode.com/problems/validate-binary-search-tree/
 
 # Graphs
